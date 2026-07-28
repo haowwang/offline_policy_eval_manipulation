@@ -1,0 +1,41 @@
+train_loss_fns:
+  Boundary_loss:
+    loss_type: Boundary_Loss
+    loss_name: boundary_loss
+    loss_weight: 1.0
+  Discounted_Reach_Bellman_Loss:
+    loss_type: Discounted_Reach_Bellman_Pass_Through_Loss
+    loss_name: bellman_loss
+    loss_weight: 1.0
+    gamma: 0.993
+
+eval_loss_fns:
+  Failure_Episode_Metrics:
+    loss_type: Failure_Episode_Metrics
+    loss_name: eval_failure_episode_metrics
+    loss_weight: 0.
+  Success_Episode_Metrics:
+    loss_type: Success_Episode_Metrics
+    loss_name: eval_success_episode_metrics
+    loss_weight: 0.
+  GT_Bellman_Regression_Loss:
+    loss_type: Regression_Loss
+    loss_name: eval_gt_bellman_regression_loss
+    loss_weight: 0.
+    criteria: l1
+
+  
+test_loss_fns:
+  Failure_Episode_Metrics:
+    loss_type: Failure_Episode_Metrics
+    loss_name: test_failure_episode_metrics
+    loss_weight: 0.
+  Success_Episode_Metrics:
+    loss_type: Success_Episode_Metrics
+    loss_name: test_success_episode_metrics
+    loss_weight: 0.
+  GT_Bellman_Regression_Loss:
+    loss_type: Regression_Loss
+    loss_name: test_gt_bellman_regression_loss
+    loss_weight: 0.
+    criteria: l1

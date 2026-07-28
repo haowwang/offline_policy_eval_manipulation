@@ -1,0 +1,7 @@
+lr: !!float 1e-5
+epoch: 5000
+batch_size: 512
+
+num_epochs_until_summary: 10
+num_epochs_until_ckpt: 1000
+num_epochs_until_plot: 1000

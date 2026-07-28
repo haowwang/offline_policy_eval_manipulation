@@ -1,0 +1,20 @@
+experiment_name: st_vib_per_dataset_100_5_5_split
+experiment_mode: train
+method_name: value_iteration_baseline
+experiment_effective_horizon: 100
+experiment_max_horizon: 200
+
+saving_base_dir: results
+saving_dir: uninitialized
+
+device: gpu
+
+wandb_entity: null
+wandb_project: null
+wandb_group: null
+wandb_experiment_note: null = 100, PER w/ alpha=0.6, beta anneals from 0.4 to 1.
+
+num_eval_plots: 50
+num_test_plots: 50
+
+seed: 2

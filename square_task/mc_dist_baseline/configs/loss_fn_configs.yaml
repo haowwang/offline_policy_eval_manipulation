@@ -1,0 +1,34 @@
+train_loss_fns:
+  CE_Loss:
+    loss_type: CE_Loss
+    loss_name: ce_loss
+    loss_weight: 1.0
+
+
+eval_loss_fns:
+  Failure_Episode_Metrics:
+    loss_type: Failure_Episode_Metrics
+    loss_name: eval_failure_episode_metrics
+    loss_weight: 0.
+  Success_Episode_Metrics:
+    loss_type: Success_Episode_Metrics
+    loss_name: eval_success_episode_metrics
+    loss_weight: 0.
+  CE_Loss:
+    loss_type: CE_Loss
+    loss_name: eval_ce_loss
+    loss_weight: 0.
+  
+test_loss_fns:
+  Failure_Episode_Metrics:
+    loss_type: Failure_Episode_Metrics
+    loss_name: test_failure_episode_metrics
+    loss_weight: 0.
+  Success_Episode_Metrics:
+    loss_type: Success_Episode_Metrics
+    loss_name: test_success_episode_metrics
+    loss_weight: 0.
+  CE_Loss:
+    loss_type: CE_Loss
+    loss_name: test_ce_loss
+    loss_weight: 0.

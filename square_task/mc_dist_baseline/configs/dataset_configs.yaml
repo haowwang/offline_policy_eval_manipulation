@@ -1,0 +1,20 @@
+dataset_type: policy_eval_dataset
+train_dataset_path_list: [datasets/dataset_100_5_5_split/train_processed.pth]
+eval_dataset_path_list: [datasets/dataset_100_5_5_split/train_processed.pth]
+test_dataset_path_list: [datasets/dataset_100_5_5_split/test_processed.pth]
+
+input_processing: False
+
+num_requested_episodes: 200
+
+method_specific_params:
+  reward_normalization_constant: 400
+  final_episode_final_reward: -200
+  num_bins: 201
+
+use_per: True
+replay_buffer_capacity: 10000
+num_per_grad_steps: 2
+alpha: 0.6
+beta_start: 0.4
+beta_end: 1.0

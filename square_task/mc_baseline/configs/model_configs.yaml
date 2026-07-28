@@ -1,0 +1,7 @@
+model_type: mlp
+num_layers: 5
+num_neurons_per_layer: 512
+act_fn: gelu
+input_dim: 3090
+output_dim: 1
+use_layer_norm: True

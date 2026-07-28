@@ -1,0 +1,10 @@
+.venv/
+**/__pycache__/
+**/wandb/
+**/ckpt/
+**/results/
+**/videos/
+**/raw_data/
+**/*videos/
+*.hdf5
+*.pth
